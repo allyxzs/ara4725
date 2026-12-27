@@ -1,0 +1,10 @@
+name: ara4725
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Theatre Costume Planner — Local theatre costume planner with goals, tasks, deadlines and on-device reminders (ARA 4725, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4725:
+    main: src/main.cr
